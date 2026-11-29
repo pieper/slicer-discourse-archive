@@ -3,7 +3,7 @@ topic_id: 49100
 title: "Dicom export 3 D echo images "
 date: 2026-11-25
 url: https://discourse.slicer.org/t/49100
-last_bumped: 2026-11-28T10:38:37.740Z
+last_bumped: 2026-11-28T12:07:15.019Z
 ---
 
 # Dicom export 3 D echo images 
@@ -55,5 +55,11 @@ last_bumped: 2026-11-28T10:38:37.740Z
 
 <p>Hi Juan,</p>
 <p>Have you tried exporting in “.vol” file format? You can import .vol as  volumetric Data in 3dSlicer using the GE Kretz ultrsound converter, included in SlicerHeart Extension.</p>
+
+---
+
+## Post #4 by @Juan_Donado (2026-11-28 12:07 UTC)
+
+<p>Thanks, Esteban. On our system (EPIQ 7C / CVx, software 11.0.4) the export menu only offers DICOM and JPEG/AVI – there is no .vol option for cardiac 3D/4D (X5-1c). As far as I understand, the Kretz reader in SlicerHeart is for GE Voluson .vol files, not Philips. Has anyone been able to export Philips cardiac 4D as .vol from EPIQ/CVx, or load it with the Kretz reader?</p>
 
 ---
