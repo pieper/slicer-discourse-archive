@@ -1,8 +1,9 @@
 ---
 topic_id: 30769
-title: "Working On A Czi Zeiss Microscopy Image Stack Reader For 3D"
+title: "Working on a CZI Zeiss microscopy image stack reader for 3D slicer, any help or advice welcome"
 date: 2023-07-25
 url: https://discourse.slicer.org/t/30769
+last_bumped: 2026-11-29T15:05:42.649Z
 ---
 
 # Working on a CZI Zeiss microscopy image stack reader for 3D slicer, any help or advice welcome
@@ -540,6 +541,102 @@ Egor</p>
 </ul>
 <p>I’m not super confident with Qt / Designer, so I’ll let you know how I get on! <img src="https://emoji.discourse-cdn.com/twitter/slight_smile.png?v=12" title=":slight_smile:" class="emoji" alt=":slight_smile:" loading="lazy" width="20" height="20"></p>
 <p>Cheers for now,<br>
+Egor</p>
+
+---
+
+## Post #13 by @EgorZindy (2026-11-29 15:05 UTC)
+
+<p>Sorry I’m replying to myself (and it’s been a long while).</p>
+<p>So to use 3-D slicer with microscopy images, at least in my opinion, I think there were two hurdles that made me go back to commercial offerings (or recommend them over my extension):</p>
+<ul>
+<li>CZI is not the only microscopy format.</li>
+<li>Trying to set colours and alpha per channel in 3D Slicer can be challenging, compared to how channel colours are set in napari or QuPath or any microscopy oriented software.</li>
+</ul>
+<p>The first issue was solved last week with this napari reader written by Sebi06:</p>
+<aside class="onebox discoursetopic" data-onebox-src="https://forum.image.sc/t/view-czi-and-other-microscopy-images-in-napari-without-converting-them-first/123302/2">
+  <header class="source">
+      <img src="https://us1.discourse-cdn.com/flex015/uploads/imagej/optimized/3X/6/4/640fe4cee01f74fe8452a3bdd7b89f74711f69d4_2_32x32.png" class="site-icon" alt="" width="32" height="32">
+
+      <a href="https://forum.image.sc/t/view-czi-and-other-microscopy-images-in-napari-without-converting-them-first/123302/2" target="_blank" rel="noopener nofollow ugc" title="06:26AM - 25 November 2026">Image.sc Forum – 25 Nov 26</a>
+  </header>
+
+  <article class="onebox-body">
+    <div class="aspect-image" style="--aspect-ratio:690/473;"><img src="https://us1.discourse-cdn.com/flex015/uploads/imagej/original/3X/d/0/d0ecc494c07469938d744eb23c82eae018ee44cb.jpeg" class="thumbnail" alt="" width="690" height="473"></div>
+
+<div class="title-wrapper">
+  <h3><a href="https://forum.image.sc/t/view-czi-and-other-microscopy-images-in-napari-without-converting-them-first/123302/2" target="_blank" rel="noopener nofollow ugc">View CZI and other microscopy images in napari—without converting them first</a></h3>
+  <div class="topic-category">
+      <span class="badge-wrapper bullet">
+        <span class="badge-category-bg" style="background-color: #AB9364;"></span>
+        <span class="badge-category clear-badge">
+          <span class="category-name">Announcements</span>
+        </span>
+      </span>
+    <div class="topic-header-extra">
+      <div class="list-tags">
+        <div class="discourse-tags">
+          <svg class="fa d-icon d-icon-tag svg-icon svg-string"><use href="#tag"></use></svg>
+            <span class="discourse-tag simple">czi</span>
+            <span class="discourse-tag simple">ome-zarr</span>
+            <span class="discourse-tag simple">refkv</span>
+            <span class="discourse-tag simple">napari</span>
+            <span class="discourse-tag simple">virtual-zarr</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <p>Magic!  I could already import CZI images into 3D Slicer, but your new reader allows me to import many more formats, so thanks for that!    Rendering needs a bit of work, but it's usable:   .  I'm thinking of adapting micro-sam2 into 3D Slicer...</p>
+
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
+<p>The second point just needed a separate dialog, which I’ve added as a docked panel on the left:</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex002/uploads/slicer/original/3X/e/e/eedb6cf54cf6b5046354bccb4385422eeaba280f.jpeg" data-download-href="/uploads/short-url/y51KOVNb4EeIcwrGKTlhRa7tIGH.jpeg?dl=1" title="image" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex002/uploads/slicer/optimized/3X/e/e/eedb6cf54cf6b5046354bccb4385422eeaba280f_2_690x416.jpeg" alt="image" data-base62-sha1="y51KOVNb4EeIcwrGKTlhRa7tIGH" width="690" height="416" srcset="https://us1.discourse-cdn.com/flex002/uploads/slicer/optimized/3X/e/e/eedb6cf54cf6b5046354bccb4385422eeaba280f_2_690x416.jpeg, https://us1.discourse-cdn.com/flex002/uploads/slicer/optimized/3X/e/e/eedb6cf54cf6b5046354bccb4385422eeaba280f_2_1035x624.jpeg 1.5x, https://us1.discourse-cdn.com/flex002/uploads/slicer/optimized/3X/e/e/eedb6cf54cf6b5046354bccb4385422eeaba280f_2_1380x832.jpeg 2x" data-dominant-color="616B67"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">image</span><span class="informations">1920×1160 491 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div><br>
+You can select a channel by clicking on it, then its histogram is interactive: you can zoom in and out with the mouse wheel, move the min and max and modify the “gamma” value by clicking on the handle. And when you import multiple volumes, the channels are added to the adjustment dialog.</p>
+<p>So anyway, here’s the new module if you would like to try it:</p>
+<aside class="onebox githubfolder github-onebox" data-onebox-src="https://github.com/zindy/SlicerSandbox/tree/master/ImportMicroscopy">
+    <header class="source github-onebox__header">
+  <span class="github-onebox__label" role="img" aria-label="Folder" title="Folder">
+    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill-rule="evenodd" d="M1.75 1A1.75 1.75 0 0 0 0 2.75v10.5C0 14.216.784 15 1.75 15h12.5A1.75 1.75 0 0 0 16 13.25v-8.5A1.75 1.75 0 0 0 14.25 3H7.5a.25.25 0 0 1-.2-.1l-.9-1.2C6.07 1.26 5.55 1 5 1H1.75Z"></path></svg>
+    <span>Folder</span>
+  </span>
+    <a class="github-onebox__repo" href="https://github.com/zindy/SlicerSandbox/tree/master/ImportMicroscopy" target="_blank" rel="noopener nofollow ugc">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"></path></svg>
+      <span>zindy/SlicerSandbox</span>
+    </a>
+</header>
+
+
+  <article class="onebox-body">
+    <h3><a href="https://github.com/zindy/SlicerSandbox/tree/master/ImportMicroscopy" target="_blank" rel="noopener nofollow ugc">SlicerSandbox/ImportMicroscopy at master · zindy/SlicerSandbox</a></h3>
+
+  <p><a href="https://github.com/zindy/SlicerSandbox/tree/master/ImportMicroscopy" target="_blank" rel="noopener nofollow ugc">master/ImportMicroscopy</a></p>
+
+  <p><span class="label1">Collection of utilities that are not polished implementations but can be useful to users - zindy/SlicerSandbox</span></p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
+<p>I would of course love to hear your opinion, and do let me know if you find any bugs.</p>
+<p>Cheers,<br>
 Egor</p>
 
 ---
