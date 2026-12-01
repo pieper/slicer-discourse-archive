@@ -3,7 +3,7 @@ topic_id: 49176
 title: "Need for a BoneReconstructionPlanner Community sub-forum"
 date: 2026-11-29
 url: https://discourse.slicer.org/t/49176
-last_bumped: 2026-11-29T21:58:03.241Z
+last_bumped: 2026-11-30T13:45:14.956Z
 ---
 
 # Need for a BoneReconstructionPlanner Community sub-forum
@@ -41,5 +41,11 @@ Slicer’s BoneReconstructionPlanner extension maintainer</p>
 </aside>
 
 <p>-Steve</p>
+
+---
+
+## Post #3 by @mau_igna_06 (2026-11-30 13:45 UTC)
+
+<p>Thank you very much Steve!</p>
 
 ---
