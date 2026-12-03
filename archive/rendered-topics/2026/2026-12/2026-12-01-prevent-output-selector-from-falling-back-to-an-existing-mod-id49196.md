@@ -3,7 +3,7 @@ topic_id: 49196
 title: "Prevent Output selector from falling back to an existing model when deleting the result in Combine Models, Dynamic Modeler, and Surface Toolbox"
 date: 2026-12-01
 url: https://discourse.slicer.org/t/49196
-last_bumped: 2026-12-01T15:53:37.773Z
+last_bumped: 2026-12-02T16:05:23.718Z
 ---
 
 # Prevent Output selector from falling back to an existing model when deleting the result in Combine Models, Dynamic Modeler, and Surface Toolbox
@@ -36,5 +36,27 @@ last_bumped: 2026-12-01T15:53:37.773Z
 
 <p>Yep, I have suffered from this problem. I can’t remember what else, but I have seen this behavior in other output selectors as well.</p>
 <p>This (never default to overwriting an existing node) might actually be a useful AI agent direction/requirement for Slicer development. <a class="mention" href="/u/ebrahim">@ebrahim</a></p>
+
+---
+
+## Post #3 by @mau_igna_06 (2026-12-01 22:57 UTC)
+
+<p>Any requirement from core-devs on how the PR should look like?</p>
+
+---
+
+## Post #4 by @Esteban_Barreiro (2026-12-02 12:43 UTC)
+
+<p>I have filed two issues in the respective repositories to follow up on this:</p>
+<ul>
+<li><strong>Dynamic Modeler</strong> &amp; <strong>Surface Toolbox</strong>: <a href="https://github.com/Slicer/SlicerSurfaceToolbox/issues/90" rel="noopener nofollow ugc">Prevent output model selector from falling back to an existing node when deleting the result in Dynamic Modeler and Surface Toolbox · Issue #90 · Slicer/SlicerSurfaceToolbox</a></li>
+<li><strong>Combine Models</strong>: <a href="https://github.com/PerkLab/SlicerSandbox/issues/56" class="inline-onebox" rel="noopener nofollow ugc">[CombineModels] Prevent output model selector from falling back to an existing node when deleting the result · Issue #56 · PerkLab/SlicerSandbox · GitHub</a></li>
+</ul>
+
+---
+
+## Post #5 by @mikebind (2026-12-02 16:05 UTC)
+
+<p>I am in favor of changing this behavior too. I would prefer dropping back to None rather than to a newly created blank node.</p>
 
 ---
