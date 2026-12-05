@@ -3,7 +3,7 @@ topic_id: 48929
 title: "Can we skip registration in the OpenDose3D dosimetry workflow?"
 date: 2026-11-16
 url: https://discourse.slicer.org/t/48929
-last_bumped: 2026-11-26T15:24:47.987Z
+last_bumped: 2026-12-04T23:02:12.196Z
 ---
 
 # Can we skip registration in the OpenDose3D dosimetry workflow?
@@ -42,5 +42,14 @@ Alex</p>
 <p>Registration is indeed not mandatory but if I skip this step, I can indeed perform the convolution but then I need to carry out the next steps “by hand”. I can launch total segmentator 4 times (I have four time points) but then, do we agree that OpenDose3D is not able to quantify the SPECT images with the right segmentation and thus is not able to perform the time-activity curve fitting?</p>
 <p>Best regards,</p>
 <p>Nicolas</p>
+
+---
+
+## Post #4 by @Alex_Vergara (2026-12-04 23:02 UTC)
+
+<p>Hello Nicolas<br>
+Each segmentation will live in the same folder as its SPECT, so every one will account correctly, just change the target time point for the segmentation. after this you can proceed to integration and everything works normally<br>
+Cheers<br>
+Alex</p>
 
 ---
