@@ -3,7 +3,7 @@ topic_id: 48643
 title: "Workflow Advice: Preclinical rat brain CT hemispheric volumetry"
 date: 2026-10-29
 url: https://discourse.slicer.org/t/48643
-last_bumped: 2026-10-29T19:56:25.585Z
+last_bumped: 2026-12-05T13:09:18.187Z
 ---
 
 # Workflow Advice: Preclinical rat brain CT hemispheric volumetry
@@ -40,5 +40,16 @@ last_bumped: 2026-10-29T19:56:25.585Z
 </ul>
 <p>Any advice helps!</p>
 <p>Thank you</p>
+
+---
+
+## Post #2 by @MasatoshiOBA (2026-12-05 13:09 UTC)
+
+<p>Hi!</p>
+<p>I’m not a neurosurgeon, but I’ve used Slicer for bone defect measurements in rats.</p>
+<p>I wonder if there are some anatomical landmarks described in rat brain atlases that could be used to define the midsagittal plane.</p>
+<p>If so, a rigid transform might be a relatively simple solution. Alternatively, the Plane Cut tool in Dynamic Modeler might be useful for separating the two hemispheres.</p>
+<p>I’m also curious about whether a flat plane would be sufficient to separate the hemispheres in an injured brain.</p>
+<p>Interesting project!</p>
 
 ---

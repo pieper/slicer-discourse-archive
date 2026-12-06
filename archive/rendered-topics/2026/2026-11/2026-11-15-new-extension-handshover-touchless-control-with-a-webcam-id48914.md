@@ -3,7 +3,7 @@ topic_id: 48914
 title: "New extension - HandsHover : touchless control with a webcam"
 date: 2026-11-15
 url: https://discourse.slicer.org/t/48914
-last_bumped: 2026-11-16T19:04:06.267Z
+last_bumped: 2026-12-06T07:23:49.524Z
 ---
 
 # New extension - HandsHover : touchless control with a webcam
@@ -93,5 +93,11 @@ Paul</p>
 <p>That’s exactly the point. First try today in the OR :</p>
 <p><img src="https://us1.discourse-cdn.com/flex002/uploads/slicer/original/3X/4/a/4a5f69408cca76479b600671b40ac0f56a5708a8.gif" alt="handshover-demo" data-base62-sha1="aBVKvVjFeOWNtYU04ixwKGCr1MY" width="440" height="330" class="animated"></p>
 <p>Another advantage is that I don’t need complex gestures. I just need to move the 3D model slightly from time to time to make small adjustments. I don’t need extremely precise hand tracking, so the system can be quite forgiving.</p>
+
+---
+
+## Post #4 by @Martin_Bellehumeur (2026-12-06 07:23 UTC)
+
+<p>Hi. Great extension.  I really like it.  I would like to make a web version of your HandsHover extension for the next NA-MIC project week  and have it work with other viewers (OHIF first).  I’ll file a draft project.  Please let me know if that is ok with you.</p>
 
 ---
