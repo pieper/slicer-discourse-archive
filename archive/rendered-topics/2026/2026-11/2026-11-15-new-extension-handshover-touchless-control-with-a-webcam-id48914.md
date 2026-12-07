@@ -3,7 +3,7 @@ topic_id: 48914
 title: "New extension - HandsHover : touchless control with a webcam"
 date: 2026-11-15
 url: https://discourse.slicer.org/t/48914
-last_bumped: 2026-12-06T07:23:49.524Z
+last_bumped: 2026-12-07T07:41:42.477Z
 ---
 
 # New extension - HandsHover : touchless control with a webcam
@@ -99,5 +99,12 @@ Paul</p>
 ## Post #4 by @Martin_Bellehumeur (2026-12-06 07:23 UTC)
 
 <p>Hi. Great extension.  I really like it.  I would like to make a web version of your HandsHover extension for the next NA-MIC project week  and have it work with other viewers (OHIF first).  I’ll file a draft project.  Please let me know if that is ok with you.</p>
+
+---
+
+## Post #5 by @Martin_Bellehumeur (2026-12-07 07:41 UTC)
+
+<p>Here the draft project: <a href="https://github.com/NA-MIC/ProjectWeek/issues/1831" class="inline-onebox" rel="noopener nofollow ugc">Project: HandsHover for OHIF · Issue #1831 · NA-MIC/ProjectWeek · GitHub</a> .<br>
+Prep calls for the conference are Tuesday 4pm CET.</p>
 
 ---
