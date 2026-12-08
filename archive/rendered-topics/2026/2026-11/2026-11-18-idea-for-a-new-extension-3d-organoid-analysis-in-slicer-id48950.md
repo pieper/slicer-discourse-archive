@@ -3,7 +3,7 @@ topic_id: 48950
 title: "Idea for a new extension: 3D organoid analysis in Slicer"
 date: 2026-11-18
 url: https://discourse.slicer.org/t/48950
-last_bumped: 2026-11-26T02:53:07.338Z
+last_bumped: 2026-12-07T23:44:14.901Z
 ---
 
 # Idea for a new extension: 3D organoid analysis in Slicer
@@ -149,5 +149,17 @@ Roya</p>
 <p>Lastly, you can send an invite to my github acct <a href="https://github.com/qmandev" rel="noopener nofollow ugc">qmandev</a> so I can join ProjectWee’s project.</p>
 <p>Have a wonderful Thanks Giving!</p>
 <p>Qiang</p>
+
+---
+
+## Post #12 by @Roya_Khajavi (2026-12-07 23:44 UTC)
+
+<p>Hi Qiang,</p>
+<p>Thank you, and I hope you had a nice Thanksgiving too! It would be great if you could test Tapenade, OrganoidTracker and SlicerOMEZarr on your end. Your findings will help us decide what to integrate and what to leave as a reference.</p>
+<p><strong>Lab machine:</strong> Not yet. For now I’ll develop and test on my own workstation, and we can decide on a dedicated machine once the workflow is more mature.</p>
+<p><strong>Repository and roles:</strong> My preference is to host the code in a public GitHub repository under the SPL / Steve Pieper umbrella, so it sits close to the core Slicer community and stays maintained after Project Week. <a class="mention" href="/u/pieper">@pieper</a>, would you be open to hosting it there? If that isn’t possible, a standalone public repo under my account would be the fallback. For roles, I’m happy to act as repo owner and coordinator, and we can settle maintainer and testing roles among us (you, Curtis and me) on the Project Week page. For data, we’ll start with the public Zenodo datasets (CC BY 4.0), so there are no permission issues for the first version.</p>
+<p><strong>GitHub:</strong> I’ll add you (qmandev) to the team on the Project Week page ( <a href="https://github.com/NA-MIC/ProjectWeek/issues/1826" class="inline-onebox" rel="noopener nofollow ugc">Project: 3D Organoid Analysis Workflow in Slicer · Issue #1826 · NA-MIC/ProjectWeek · GitHub</a> ), and I’ll invite you to the code repository as soon as it’s created.</p>
+<p>Thanks again,<br>
+Roya</p>
 
 ---

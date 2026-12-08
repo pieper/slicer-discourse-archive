@@ -1,8 +1,9 @@
 ---
 topic_id: 8723
-title: "Publicly Available Segmentations For The Eye"
+title: "Publicly available segmentations for the eye"
 date: 2019-10-09
 url: https://discourse.slicer.org/t/8723
+last_bumped: 2026-12-08T05:50:21.888Z
 ---
 
 # Publicly available segmentations for the eye
@@ -83,5 +84,29 @@ I found this:  <a href="https://www.slicer.org/wiki/Slicer3.4:Training" rel="nof
 ## Post #9 by @maggievep (2022-09-22 23:08 UTC)
 
 <p>I’m sorry, where can I find the tutorial for eyeball and eye muscle segmentation? Thank you!!</p>
+
+---
+
+## Post #10 by @Rohan_Peddi (2026-12-08 05:50 UTC)
+
+<p>Hello,</p>
+<p>I am also working on eye modelling and biomechanical simulations, and I would like to know a little more about your approach.</p>
+<p>I have a few questions:</p>
+<ol>
+<li>
+<p>How can we accurately segment the thin layers of the eye, such as the cornea, sclera, retina, choroid, retinal pigment epithelium (RPE), and other internal structures? These layers are very thin, so manual segmentation using MRI or CT scans seems quite difficult.</p>
+</li>
+<li>
+<p>Are there any ready-made 3D models, segmentation files, or datasets available that contain these individual eye layers?</p>
+</li>
+<li>
+<p>How do you recommend creating a complete 3D eye model? Should we start with MRI/CT images and perform segmentation in 3D Slicer, or are there other tools or methods that can make this process easier?</p>
+</li>
+<li>
+<p>Once we obtain the segmentations, what is the best way to convert them into a 3D CAD model suitable for further modelling and finite element analysis?</p>
+</li>
+</ol>
+<p>I am particularly interested in understanding how to create an anatomically accurate eye model with all its individual tissue layers.</p>
+<p>I would really appreciate any guidance or resources you could share.</p>
 
 ---
