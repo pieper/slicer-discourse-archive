@@ -7,3 +7,4 @@
 - [2026 12 06 Bonereconstructionplanner Webinar](2026-12-06-bonereconstructionplanner-webinar-id49281.md)
 - [2026 12 07 Next Pw 46 Prep Meeting Tues Dec 8Th At 10Am Et](2026-12-07-next-pw-46-prep-meeting-tues-dec-8th-at-10am-et-id49294.md)
 - [2026 12 07 Video Tutorials Mandible Reconstruction With Fibula Free Fla](2026-12-07-video-tutorials-mandible-reconstruction-with-fibula-free-fla-id49292.md)
+- [2026 12 08 Cant Find Pytorch Extension](2026-12-08-cant-find-pytorch-extension-id49302.md)
