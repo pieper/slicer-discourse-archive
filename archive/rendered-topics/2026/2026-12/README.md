@@ -8,3 +8,7 @@
 - [2026 12 07 Next Pw 46 Prep Meeting Tues Dec 8Th At 10Am Et](2026-12-07-next-pw-46-prep-meeting-tues-dec-8th-at-10am-et-id49294.md)
 - [2026 12 07 Video Tutorials Mandible Reconstruction With Fibula Free Fla](2026-12-07-video-tutorials-mandible-reconstruction-with-fibula-free-fla-id49292.md)
 - [2026 12 08 Cant Find Pytorch Extension](2026-12-08-cant-find-pytorch-extension-id49302.md)
+- [2026 12 09 2026 12 15 Weekly Meeting](2026-12-09-2026-12-15-weekly-meeting-id49319.md)
+- [2026 12 09 Endoscopy Module Flythrough Camera Starts Rotated 90 View Up](2026-12-09-endoscopy-module-flythrough-camera-starts-rotated-90-view-up-id49317.md)
+- [2026 12 09 Hello From A Dental 3D Printing And Manufacturing Background](2026-12-09-hello-from-a-dental-3d-printing-and-manufacturing-background-id49318.md)
+- [2026 12 10 3D Slicer Security Report Arbitrary File Write When Opening](2026-12-10-3d-slicer-security-report-arbitrary-file-write-when-opening-id49323.md)
