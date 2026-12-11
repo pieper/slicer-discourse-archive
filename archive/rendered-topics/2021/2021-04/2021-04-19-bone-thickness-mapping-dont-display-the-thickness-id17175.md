@@ -1,8 +1,9 @@
 ---
 topic_id: 17175
-title: "Bone Thickness Mapping Dont Display The Thickness"
+title: "Bone Thickness Mapping don't display the thickness"
 date: 2021-04-19
 url: https://discourse.slicer.org/t/17175
+last_bumped: 2026-12-11T05:38:18.230Z
 ---
 
 # Bone Thickness Mapping don't display the thickness
@@ -54,5 +55,11 @@ My second question is how can I do a layer-by-layer evaluation? Can you help me 
 <p>In the file C:\Users\Usuario\AppData\Roaming\NA-MIC\Extensions-29402\BoneThicknessMapping\lib\Slicer-4.11\qt-scripted-modules\BoneThicknessMapping.py, please modify line 931 as follows:</p>
 <p>Change ‘airCellTable’ to ‘airCellTableNode’</p>
 <p>After making this change, please save the file and try running the program again.</p>
+
+---
+
+## Post #6 by @mohammed_alshakhas (2026-12-11 05:38 UTC)
+
+<p>can you explain how to use to show thinckrness ?</p>
 
 ---

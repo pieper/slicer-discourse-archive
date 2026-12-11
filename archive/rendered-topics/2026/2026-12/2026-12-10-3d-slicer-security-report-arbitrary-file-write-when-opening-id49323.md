@@ -3,7 +3,7 @@ topic_id: 49323
 title: "3D Slicer security report: arbitrary file write when opening a crafted .mrb scene bundle"
 date: 2026-12-10
 url: https://discourse.slicer.org/t/49323
-last_bumped: 2026-12-10T11:06:19.000Z
+last_bumped: 2026-12-10T18:37:07.093Z
 ---
 
 # 3D Slicer security report: arbitrary file write when opening a crafted .mrb scene bundle
@@ -175,5 +175,12 @@ rebuilt with the change.</p>
 <p>Best regards,<br>
 Alex J.</p>
 <p>(Attachment upload.zip is missing)</p>
+
+---
+
+## Post #2 by @pieper (2026-12-10 18:37 UTC)
+
+<p>From a quick read this looks very logical to me.</p>
+<p>Anyone else on this list want to comment?</p>
 
 ---
