@@ -12,3 +12,4 @@
 - [2026 12 09 Endoscopy Module Flythrough Camera Starts Rotated 90 View Up](2026-12-09-endoscopy-module-flythrough-camera-starts-rotated-90-view-up-id49317.md)
 - [2026 12 09 Hello From A Dental 3D Printing And Manufacturing Background](2026-12-09-hello-from-a-dental-3d-printing-and-manufacturing-background-id49318.md)
 - [2026 12 10 3D Slicer Security Report Arbitrary File Write When Opening](2026-12-10-3d-slicer-security-report-arbitrary-file-write-when-opening-id49323.md)
+- [2026 12 12 Bone Thickess For Facial Skeleton](2026-12-12-bone-thickess-for-facial-skeleton-id49330.md)

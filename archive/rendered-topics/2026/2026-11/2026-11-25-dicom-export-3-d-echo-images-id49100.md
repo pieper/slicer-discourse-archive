@@ -3,7 +3,7 @@ topic_id: 49100
 title: "Dicom export 3 D echo images "
 date: 2026-11-25
 url: https://discourse.slicer.org/t/49100
-last_bumped: 2026-12-02T01:33:46.840Z
+last_bumped: 2026-12-12T00:22:29.347Z
 ---
 
 # Dicom export 3 D echo images 
@@ -71,5 +71,11 @@ last_bumped: 2026-12-02T01:33:46.840Z
 <p>Thanks, Esteban, for your suggestion. Any comments from the SlicerHeart team would be very welcome.</p>
 <p></p><div class="video-placeholder-container" data-video-src="https://us1.discourse-cdn.com/flex002/uploads/slicer/original/3X/9/9/99dab6971a82e632906ca9090d902a986d933e53.mp4" data-thumbnail-src="https://us1.discourse-cdn.com/flex002/uploads/slicer/original/3X/9/e/9e581e90acf39e2602b1a1d1809128621e2be1db.jpeg" data-video-base62-sha1="lX3DVjbl2pHNeMeR3JOKPdoCwuv.mp4">
   </div><p></p>
+
+---
+
+## Post #6 by @Juan_Donado (2026-12-12 00:22 UTC)
+
+<p><a class="mention" href="/u/lassoan">@lassoan</a> any thoughts on validating geometry from the native (200D,3CF1) data against QLAB? I’m currently checking with my institution whether I can share an anonymized sample.</p>
 
 ---
