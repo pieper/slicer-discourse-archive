@@ -3,7 +3,7 @@ topic_id: 48950
 title: "Idea for a new extension: 3D organoid analysis in Slicer"
 date: 2026-11-18
 url: https://discourse.slicer.org/t/48950
-last_bumped: 2026-12-07T23:44:14.901Z
+last_bumped: 2026-12-12T19:46:57.575Z
 ---
 
 # Idea for a new extension: 3D organoid analysis in Slicer
@@ -161,5 +161,15 @@ Roya</p>
 <p><strong>GitHub:</strong> I’ll add you (qmandev) to the team on the Project Week page ( <a href="https://github.com/NA-MIC/ProjectWeek/issues/1826" class="inline-onebox" rel="noopener nofollow ugc">Project: 3D Organoid Analysis Workflow in Slicer · Issue #1826 · NA-MIC/ProjectWeek · GitHub</a> ), and I’ll invite you to the code repository as soon as it’s created.</p>
 <p>Thanks again,<br>
 Roya</p>
+
+---
+
+## Post #13 by @pieper (2026-12-12 19:46 UTC)
+
+<p>Hi <a class="mention" href="/u/roya_khajavi">@Roya_Khajavi</a> -</p>
+<p>I think if we want to encourage a community around this topic it would be good to create a github organization to house the extension code and related repositories.  Lately we have been organizing our analysis code into at least two repos, one for a headless computing package, typically a pip installable package that is also put into PyPI so that we can operate in batch mode, and then a Slicer extension that provides interactive modules for application.  We may also want to have some kind of database and/or web interface to work with the data, so an org that can have multiple coordinated repos would make sense.</p>
+<p>And yes, for Project Week it’s good to have representative sample datasets so that we can make mockup illustrations to give people a better idea of what’s needed and what’s possible.</p>
+<p>Best,<br>
+Steve</p>
 
 ---

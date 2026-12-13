@@ -13,3 +13,4 @@
 - [2026 12 09 Hello From A Dental 3D Printing And Manufacturing Background](2026-12-09-hello-from-a-dental-3d-printing-and-manufacturing-background-id49318.md)
 - [2026 12 10 3D Slicer Security Report Arbitrary File Write When Opening](2026-12-10-3d-slicer-security-report-arbitrary-file-write-when-opening-id49323.md)
 - [2026 12 12 Bone Thickess For Facial Skeleton](2026-12-12-bone-thickess-for-facial-skeleton-id49330.md)
+- [2026 12 13 New Open Source Extension Condyleworkflow Step By Step 3D Co](2026-12-13-new-open-source-extension-condyleworkflow-step-by-step-3d-co-id49342.md)
