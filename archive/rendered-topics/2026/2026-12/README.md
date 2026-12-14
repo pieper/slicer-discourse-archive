@@ -14,3 +14,7 @@
 - [2026 12 10 3D Slicer Security Report Arbitrary File Write When Opening](2026-12-10-3d-slicer-security-report-arbitrary-file-write-when-opening-id49323.md)
 - [2026 12 12 Bone Thickess For Facial Skeleton](2026-12-12-bone-thickess-for-facial-skeleton-id49330.md)
 - [2026 12 13 New Open Source Extension Condyleworkflow Step By Step 3D Co](2026-12-13-new-open-source-extension-condyleworkflow-step-by-step-3d-co-id49342.md)
+- [2026 12 14 Make Scan Model Solid](2026-12-14-make-scan-model-solid-id49355.md)
+- [2026 12 14 New Open Source Extension Simulation Moinai Physio From 3D C](2026-12-14-new-open-source-extension-simulation-moinai-physio-from-3d-c-id49358.md)
+- [2026 12 14 New Scripted Module Quantification Color Exporter Bake Activ](2026-12-14-new-scripted-module-quantification-color-exporter-bake-activ-id49351.md)
+- [2026 12 14 Next Pw 46 Prep Meeting Tues Dec 15Th At 10Am Et](2026-12-14-next-pw-46-prep-meeting-tues-dec-15th-at-10am-et-id49356.md)
