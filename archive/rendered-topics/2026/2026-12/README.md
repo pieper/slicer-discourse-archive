@@ -19,3 +19,6 @@
 - [2026 12 14 New Scripted Module Quantification Color Exporter Bake Activ](2026-12-14-new-scripted-module-quantification-color-exporter-bake-activ-id49351.md)
 - [2026 12 14 Next Pw 46 Prep Meeting Tues Dec 15Th At 10Am Et](2026-12-14-next-pw-46-prep-meeting-tues-dec-15th-at-10am-et-id49356.md)
 - [2026 12 16 3D Volume Either Renders Solid Box Or Not At All](2026-12-16-3d-volume-either-renders-solid-box-or-not-at-all-id49371.md)
+- [2026 12 17 Commercial Usage And Redistribution Of Ctabrainbaseline Nrrd](2026-12-17-commercial-usage-and-redistribution-of-ctabrainbaseline-nrrd-id49390.md)
+- [2026 12 17 Maskwrite 3D An Ipad App For Editing Segmentations That Expo](2026-12-17-maskwrite-3d-an-ipad-app-for-editing-segmentations-that-expo-id49382.md)
+- [2026 12 17 Please Help I Dont Know What Im Doing](2026-12-17-please-help-i-dont-know-what-im-doing-id49383.md)

@@ -3,7 +3,7 @@ topic_id: 49371
 title: "3D volume either renders solid box or not at all"
 date: 2026-12-16
 url: https://discourse.slicer.org/t/49371
-last_bumped: 2026-12-17T00:23:50.320Z
+last_bumped: 2026-12-18T00:51:35.869Z
 ---
 
 # 3D volume either renders solid box or not at all
@@ -33,5 +33,11 @@ last_bumped: 2026-12-17T00:23:50.320Z
 
 <p>Did you try (1) centering the 3d view, and (2) set it to Ortographic Projection?</p>
 <p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex002/uploads/slicer/original/3X/f/8/f8bba905d399529387aa7c2ade26095f49290cbc.png" data-download-href="/uploads/short-url/zuotjNtXX4emkj7Kj6dJCl6dVPC.png?dl=1" title="Captura de pantalla 2026-12-16 212324" rel="noopener nofollow ugc"><img src="https://us1.discourse-cdn.com/flex002/uploads/slicer/original/3X/f/8/f8bba905d399529387aa7c2ade26095f49290cbc.png" alt="Captura de pantalla 2026-12-16 212324" data-base62-sha1="zuotjNtXX4emkj7Kj6dJCl6dVPC" width="532" height="416"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">Captura de pantalla 2026-12-16 212324</span><span class="informations">532×416 62 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+
+---
+
+## Post #4 by @blenser4 (2026-12-18 00:51 UTC)
+
+<p>Centering the 3D view is a good first check, and I would also try a different volume rendering preset before changing other settings. A solid box often means the transfer function is making the background opaque, so a preset with more transparency can quickly confirm that.</p>
 
 ---

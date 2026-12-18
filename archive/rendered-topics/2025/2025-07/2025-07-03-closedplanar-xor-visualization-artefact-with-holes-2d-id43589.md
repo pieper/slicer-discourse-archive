@@ -1,8 +1,9 @@
 ---
 topic_id: 43589
-title: "Closedplanar Xor Visualization Artefact With Holes 2D"
+title: "CLOSEDPLANAR_XOR visualization artefact with holes 2D"
 date: 2025-07-03
 url: https://discourse.slicer.org/t/43589
+last_bumped: 2026-12-17T13:50:27.998Z
 ---
 
 # CLOSEDPLANAR_XOR visualization artefact with holes 2D
@@ -401,5 +402,13 @@ In this case the input data are closed contours from an already published datase
 ## Post #6 by @lassoan (2025-07-09 11:03 UTC)
 
 <p>You can see the original planar contours if in Segmentations module you choose to display the planar contour or ribbon representation.</p>
+
+---
+
+## Post #7 by @ferhue (2026-12-17 13:50 UTC)
+
+<p>I have implemented the correct dealing of CLOSEDPLANAR_XOR contours using Clipper2 as suggested. It’s in here: <a href="https://igit.ific.uv.es/ferhue/dcm-rt-physics/-/blob/main/drtp/RTStruct.cpp#L268" class="inline-onebox-loading" rel="noopener nofollow ugc">https://igit.ific.uv.es/ferhue/dcm-rt-physics/-/blob/main/drtp/RTStruct.cpp#L268</a><br>
+It gives the same results as transforming to a keyhole and storing as CLOSEDPLANAR</p>
+<p>In case you want to apply something similar in Slicer.</p>
 
 ---

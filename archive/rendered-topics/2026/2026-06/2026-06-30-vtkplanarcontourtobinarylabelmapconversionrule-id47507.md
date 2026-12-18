@@ -3,7 +3,7 @@ topic_id: 47507
 title: "vtkPlanarContourToBinaryLabelmapConversionRule"
 date: 2026-06-30
 url: https://discourse.slicer.org/t/47507
-last_bumped: 2026-07-01T13:58:28.680Z
+last_bumped: 2026-12-17T13:52:40.565Z
 ---
 
 # vtkPlanarContourToBinaryLabelmapConversionRule
@@ -153,5 +153,12 @@ In fact, they are relying on the Clipper2 library that Andras mentioned (<a href
 </blockquote>
 </aside>
 <p>These are due to a 2D visualization issue. Unfortunately it is not uncommon that <code>vtkPlaneCutter</code> in <code>vtkMRMLSegmentationsDisplayableManager2D</code> fails to give correct result. This occurs when you have a polydata type representation selected for slice visualization for your segmentation. If you change it to labelmap (Segmentations / Display / Advanced) then you’ll see the correct slice display.</p>
+
+---
+
+## Post #10 by @ferhue (2026-12-17 13:52 UTC)
+
+<p>For my case, I just created a standalone application with Clipper2 that does the direct Planarcontour to BinaryLabelmap conversion slice by slice without having to rely on Slicer or VTK:<br>
+<a href="https://igit.ific.uv.es/ferhue/dcm-rt-physics/-/blob/main/drtp/RTStruct.cpp#L268" class="onebox" target="_blank" rel="noopener nofollow ugc">https://igit.ific.uv.es/ferhue/dcm-rt-physics/-/blob/main/drtp/RTStruct.cpp#L268</a></p>
 
 ---
