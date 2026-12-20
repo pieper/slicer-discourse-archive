@@ -23,3 +23,4 @@
 - [2026 12 17 Maskwrite 3D An Ipad App For Editing Segmentations That Expo](2026-12-17-maskwrite-3d-an-ipad-app-for-editing-segmentations-that-expo-id49382.md)
 - [2026 12 17 Please Help I Dont Know What Im Doing](2026-12-17-please-help-i-dont-know-what-im-doing-id49383.md)
 - [2026 12 18 Synchronising Sequences](2026-12-18-synchronising-sequences-id49410.md)
+- [2026 12 19 Warp Solidify Does Not Work](2026-12-19-warp-solidify-does-not-work-id49433.md)

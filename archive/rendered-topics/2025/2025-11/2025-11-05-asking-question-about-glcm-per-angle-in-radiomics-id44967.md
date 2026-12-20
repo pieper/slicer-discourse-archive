@@ -3,7 +3,7 @@ topic_id: 44967
 title: "Asking question about GLCM per angle in radiomics"
 date: 2025-11-05
 url: https://discourse.slicer.org/t/44967
-last_bumped: 2026-07-14T01:06:23.335Z
+last_bumped: 2026-12-19T21:16:20.191Z
 ---
 
 # Asking question about GLCM per angle in radiomics
@@ -404,5 +404,62 @@ radiomic_features = jl.Radiomics.extract_radiomic_features(img, mask, spacing, k
 
 <p>I had suspected that sensitivity to anisotropy might differ between [None] and [‘no_weighting’], but it appears one cannot categorically state which offers higher sensitivity. While the relationship does not hold perfectly due to the asymmetry in where the normalization process is applied, the two generally follow the relationship defined by Jensen’s inequality for convex functions.</p>
 <p>In any case, regarding anisotropy, it might be better to directly use the “GLCM” for each angle obtained during the [None] calculation process.</p>
+
+---
+
+## Post #18 by @aujinen (2026-12-19 21:16 UTC)
+
+<p>I have presented the information gathered thus far at a regional meeting of the Japanese Society of Oral and Maxillofacial Radiology. The materials are available below. I’m sorry, but the materials are in Japanese.</p><aside class="onebox pdf" data-onebox-src="https://www5.dent.niigata-u.ac.jp/~nisiyama/Effect_of_img_rot_angle_on_Radiomics.pdf">
+  <header class="source">
+
+      <a href="https://www5.dent.niigata-u.ac.jp/~nisiyama/Effect_of_img_rot_angle_on_Radiomics.pdf" target="_blank" rel="noopener nofollow ugc">www5.dent.niigata-u.ac.jp</a>
+  </header>
+
+  <article class="onebox-body">
+    <a href="https://www5.dent.niigata-u.ac.jp/~nisiyama/Effect_of_img_rot_angle_on_Radiomics.pdf" target="_blank" rel="noopener nofollow ugc"><span class="pdf-onebox-logo"></span></a>
+
+<h3><a href="https://www5.dent.niigata-u.ac.jp/~nisiyama/Effect_of_img_rot_angle_on_Radiomics.pdf" target="_blank" rel="noopener nofollow ugc">Effect_of_img_rot_angle_on_Radiomics.pdf</a></h3>
+
+  <p class="filesize">2.18 MB</p>
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+<aside class="onebox allowlistedgeneric" data-onebox-src="https://speakerdeck.com/aujinen/effect-of-img-rot-angle-on-radiomics">
+  <header class="source">
+      <img src="https://d1eu30co0ohy4w.cloudfront.net/assets/favicon-a9c8955435dbde5af937c1a1dc73c58bfbc50760d945d12aa12c902d4047ac10.png" class="site-icon" alt="" width="500" height="500">
+
+      <a href="https://speakerdeck.com/aujinen/effect-of-img-rot-angle-on-radiomics" target="_blank" rel="noopener nofollow ugc">Speaker Deck</a>
+  </header>
+
+  <article class="onebox-body">
+    <div class="aspect-image" style="--aspect-ratio:690/388;"><img src="https://files.speakerdeck.com/presentations/94f07e8f9e384685acb6006522f1040d/slide_0.jpg?41831889" class="thumbnail" alt="" width="690" height="388"></div>
+
+<h3><a href="https://speakerdeck.com/aujinen/effect-of-img-rot-angle-on-radiomics" target="_blank" rel="noopener nofollow ugc">画像の回転角が深層学習並びにRadiomics特徴量に及ぼす影響について</a></h3>
+
+  <p>NPO法人日本歯科放射線学会第45回関西・九州合同地方会
+開催日： 2026年12月19日（土）
+会場： 岐阜キャッスルイン（岐阜県岐阜市）
+発表スライドおよび資料
+深層学習ならびにRadiomicsを利用する上での、不変性という概念と利用における注意点をサンプルデータから考察したもの。
+学生…</p>
+
+
+  </article>
+
+  <div class="onebox-metadata">
+    
+    
+  </div>
+
+  <div style="clear: both"></div>
+</aside>
+
 
 ---

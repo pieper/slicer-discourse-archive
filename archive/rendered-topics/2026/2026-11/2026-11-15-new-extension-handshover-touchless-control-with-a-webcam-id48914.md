@@ -3,7 +3,7 @@ topic_id: 48914
 title: "New extension - HandsHover : touchless control with a webcam"
 date: 2026-11-15
 url: https://discourse.slicer.org/t/48914
-last_bumped: 2026-12-07T07:41:42.477Z
+last_bumped: 2026-12-20T01:37:57.212Z
 ---
 
 # New extension - HandsHover : touchless control with a webcam
@@ -106,5 +106,17 @@ Paul</p>
 
 <p>Here the draft project: <a href="https://github.com/NA-MIC/ProjectWeek/issues/1831" class="inline-onebox" rel="noopener nofollow ugc">Project: HandsHover for OHIF · Issue #1831 · NA-MIC/ProjectWeek · GitHub</a> .<br>
 Prep calls for the conference are Tuesday 4pm CET.</p>
+
+---
+
+## Post #6 by @Paul_M (2026-12-19 19:07 UTC)
+
+<p>of course! thanks for using it <img src="https://emoji.discourse-cdn.com/twitter/slight_smile.png?v=16" title=":slight_smile:" class="emoji" alt=":slight_smile:" loading="lazy" width="20" height="20"></p>
+
+---
+
+## Post #7 by @blenser4 (2026-12-20 01:37 UTC)
+
+<p>Keeping the gestures simple seems like the right call for an operating room setting, where nobody wants to learn a new control scheme under pressure. It is nice to see the idea already being tried in practice and adapted for other viewers.</p>
 
 ---
