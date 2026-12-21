@@ -24,3 +24,4 @@
 - [2026 12 17 Please Help I Dont Know What Im Doing](2026-12-17-please-help-i-dont-know-what-im-doing-id49383.md)
 - [2026 12 18 Synchronising Sequences](2026-12-18-synchronising-sequences-id49410.md)
 - [2026 12 19 Warp Solidify Does Not Work](2026-12-19-warp-solidify-does-not-work-id49433.md)
+- [2026 12 20 Faster Way To Place Many Fiducial Points Without Repeated Cl](2026-12-20-faster-way-to-place-many-fiducial-points-without-repeated-cl-id49445.md)

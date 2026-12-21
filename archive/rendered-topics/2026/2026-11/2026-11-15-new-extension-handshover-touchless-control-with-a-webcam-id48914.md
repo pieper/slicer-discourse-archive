@@ -3,7 +3,7 @@ topic_id: 48914
 title: "New extension - HandsHover : touchless control with a webcam"
 date: 2026-11-15
 url: https://discourse.slicer.org/t/48914
-last_bumped: 2026-12-20T01:37:57.212Z
+last_bumped: 2026-12-20T09:41:05.874Z
 ---
 
 # New extension - HandsHover : touchless control with a webcam
@@ -118,5 +118,11 @@ Prep calls for the conference are Tuesday 4pm CET.</p>
 ## Post #7 by @blenser4 (2026-12-20 01:37 UTC)
 
 <p>Keeping the gestures simple seems like the right call for an operating room setting, where nobody wants to learn a new control scheme under pressure. It is nice to see the idea already being tried in practice and adapted for other viewers.</p>
+
+---
+
+## Post #8 by @Martin_Bellehumeur (2026-12-20 09:41 UTC)
+
+<p><img src="https://us1.discourse-cdn.com/flex002/uploads/slicer/original/3X/6/c/6c03148c4c56cc23f9c2f678ca09712bfbca7c24.gif" alt="HandsHoverWebSub" data-base62-sha1="fpwaj3qRI9TZyLtsmiJdLFpCqpK" width="480" height="272" class="animated"> Thanks!  IT helps to demo the WebSub subscribe/publish messaging.</p>
 
 ---
