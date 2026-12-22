@@ -3,7 +3,7 @@ topic_id: 49390
 title: "Commercial usage and redistribution of CTABrainBaseline.nrrd"
 date: 2026-12-17
 url: https://discourse.slicer.org/t/49390
-last_bumped: 2026-12-17T20:33:52.099Z
+last_bumped: 2026-12-22T00:38:53.029Z
 ---
 
 # Commercial usage and redistribution of CTABrainBaseline.nrrd
@@ -56,5 +56,11 @@ med+AM</p>
 ## Post #2 by @pieper (2026-12-17 20:33 UTC)
 
 <p>I’m not sure of the exact history of that file, but any data that was submitted to a Slicer repository would be covered by the Slicer license: <a href="https://github.com/Slicer/Slicer/blob/main/License.txt">https://github.com/Slicer/Slicer/blob/main/License.txt</a></p>
+
+---
+
+## Post #3 by @blenser4 (2026-12-22 00:38 UTC)
+
+<p>For a commercial demo I would keep a copy of that license text with the 512 by 512 by 231 volume and note where the file came from, since the exact history of this dataset is still unclear. Does the Slicer license cover derived geometry like the mesh you plan to show, or only redistribution of the original file?</p>
 
 ---

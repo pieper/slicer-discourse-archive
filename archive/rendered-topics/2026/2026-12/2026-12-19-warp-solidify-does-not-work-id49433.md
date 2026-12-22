@@ -3,7 +3,7 @@ topic_id: 49433
 title: "Warp solidify does not work"
 date: 2026-12-19
 url: https://discourse.slicer.org/t/49433
-last_bumped: 2026-12-20T13:36:45.471Z
+last_bumped: 2026-12-21T18:01:02.581Z
 ---
 
 # Warp solidify does not work
@@ -143,5 +143,11 @@ Tested on Windows with Slicer built from source:
   <div style="clear: both"></div>
 </aside>
 
+
+---
+
+## Post #6 by @sandress (2026-12-21 18:01 UTC)
+
+<p>Thank you <a class="mention" href="/u/lassoan">@lassoan</a>, the pr is merged.</p>
 
 ---
