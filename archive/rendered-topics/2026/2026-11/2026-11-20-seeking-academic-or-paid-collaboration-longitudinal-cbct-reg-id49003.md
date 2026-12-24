@@ -3,7 +3,7 @@ topic_id: 49003
 title: "Seeking Academic or Paid Collaboration – Longitudinal CBCT Registration and Volumetric Bone Healing Analysis"
 date: 2026-11-20
 url: https://discourse.slicer.org/t/49003
-last_bumped: 2026-11-26T05:27:53.078Z
+last_bumped: 2026-12-23T10:32:13.520Z
 ---
 
 # Seeking Academic or Paid Collaboration – Longitudinal CBCT Registration and Volumetric Bone Healing Analysis
@@ -79,5 +79,27 @@ last_bumped: 2026-11-26T05:27:53.078Z
 <p>Thank you so much for the advice, I will try this approach as well, hope it works!</p>
 <p>Best wishes,</p>
 <p>Amila.</p>
+
+---
+
+## Post #4 by @dangis (2026-12-23 08:02 UTC)
+
+<p>Hi Amila,</p>
+<p>I specialize in dental CBCT segmentation and registration in 3D Slicer, and I’m open to paid consultation or technical collaboration.</p>
+<p>What I can do for your project:</p>
+<ul>
+<li>Build a reproducible T0/T1 rigid registration workflow for limited-FOV CBCT directly inside 3D Slicer (using stable mandibular structures)</li>
+<li>Segment the T0 extraction socket and quantify T1 mineralized bone volume in batch</li>
+<li>Document and walk you through the workflow so you can run it independently on all 59 pairs</li>
+</ul>
+<p>Feel free to DM me with 1–2 de-identified sample pairs if you’d like to test feasibility first.</p>
+
+---
+
+## Post #5 by @zerobitfulladder (2026-12-23 10:32 UTC)
+
+<p>Hi Amila,</p>
+<p>Did the surface registration work for you? If you still need help, I’d like to try it on one of your scan pairs.</p>
+<p>I studied computer science and I write software. I’m not a medical imaging specialist and I haven’t worked with CBCT before, but I’m interested in the problem and would like to help.</p>
 
 ---
