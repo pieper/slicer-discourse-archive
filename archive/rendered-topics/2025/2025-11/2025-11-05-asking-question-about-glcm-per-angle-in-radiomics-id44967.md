@@ -3,7 +3,7 @@ topic_id: 44967
 title: "Asking question about GLCM per angle in radiomics"
 date: 2025-11-05
 url: https://discourse.slicer.org/t/44967
-last_bumped: 2026-12-21T00:11:47.772Z
+last_bumped: 2026-12-25T03:21:44.480Z
 ---
 
 # Asking question about GLCM per angle in radiomics
@@ -467,5 +467,11 @@ radiomic_features = jl.Radiomics.extract_radiomic_features(img, mask, spacing, k
 ## Post #19 by @simplyetchedsite (2026-12-21 00:11 UTC)
 
 <p>Thank you for following this up with the rotation angle findings and the meeting material. The distinction between preserving anisotropy and averaging it away is exactly the sort of detail that can change GLCM results without being obvious in the settings.</p>
+
+---
+
+## Post #20 by @symbolfan631 (2026-12-25 03:21 UTC)
+
+<p>Thank you for sharing the meeting material and the follow up on rotation angles. I had not appreciated how much the weightingNorm choice can affect anisotropy before any angle averaging is reported.  For reproducibility, would you recommend reporting both the weightingNorm setting and whether features were averaged over angles in any methods summary?</p>
 
 ---
