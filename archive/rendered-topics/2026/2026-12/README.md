@@ -30,3 +30,4 @@
 - [2026 12 21 No Pw Prep Meeting This Week Or Next](2026-12-21-no-pw-prep-meeting-this-week-or-next-id49457.md)
 - [2026 12 21 Segmenting Blocks On A Large 2D Layout Map Image And Measuri](2026-12-21-segmenting-blocks-on-a-large-2d-layout-map-image-and-measuri-id49455.md)
 - [2026 12 23 Dicomwebbrowser Download Fails](2026-12-23-dicomwebbrowser-download-fails-id49476.md)
+- [2026 12 25 Today Is The Last Day For Early Bird Registration](2026-12-25-today-is-the-last-day-for-early-bird-registration-id49496.md)

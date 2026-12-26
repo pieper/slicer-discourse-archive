@@ -1,8 +1,9 @@
 ---
 topic_id: 14802
-title: "Is 3D Slicer Available For A Tablet"
+title: "Is 3D Slicer available for a tablet?"
 date: 2020-11-28
 url: https://discourse.slicer.org/t/14802
+last_bumped: 2026-12-26T02:48:57.950Z
 ---
 
 # Is 3D Slicer available for a tablet?
@@ -105,5 +106,18 @@ The link is here:<br>
 ## Post #12 by @aldoSanchez (2020-12-05 20:07 UTC)
 
 <p>I use a simple pen touch with no keys</p>
+
+---
+
+## Post #13 by @Nose_Goes (2026-12-17 15:53 UTC)
+
+<p>Yes there’s an app I made called Maskwrite 3d <a href="https://apps.apple.com/us/app/maskwrite-3d/id6829152716" class="inline-onebox" rel="noopener nofollow ugc">‎Maskwrite 3D App - App Store</a></p>
+<p>I am looking for any feedback as well</p>
+
+---
+
+## Post #14 by @tipoletras718 (2026-12-26 02:48 UTC)
+
+<p>Thanks for sharing this. When you export the scene and reopen it in Slicer on a desktop, does the segmentation keep the same segment names and colors, or do you need to rename anything after import?</p>
 
 ---

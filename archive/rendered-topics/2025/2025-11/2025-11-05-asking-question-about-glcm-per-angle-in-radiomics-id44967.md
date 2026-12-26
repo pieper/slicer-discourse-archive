@@ -3,7 +3,7 @@ topic_id: 44967
 title: "Asking question about GLCM per angle in radiomics"
 date: 2025-11-05
 url: https://discourse.slicer.org/t/44967
-last_bumped: 2026-12-25T03:21:44.480Z
+last_bumped: 2026-12-26T01:49:43.951Z
 ---
 
 # Asking question about GLCM per angle in radiomics
@@ -473,5 +473,20 @@ radiomic_features = jl.Radiomics.extract_radiomic_features(img, mask, spacing, k
 ## Post #20 by @symbolfan631 (2026-12-25 03:21 UTC)
 
 <p>Thank you for sharing the meeting material and the follow up on rotation angles. I had not appreciated how much the weightingNorm choice can affect anisotropy before any angle averaging is reported.  For reproducibility, would you recommend reporting both the weightingNorm setting and whether features were averaged over angles in any methods summary?</p>
+
+---
+
+## Post #21 by @aujinen (2026-12-25 23:44 UTC)
+
+<p>Thank you for referring to the meeting materials despite them being in Japanese.</p>
+<p>Since the default setting is [None], it would be best to specify the value if you change the setting. Please note that the test images used this time are merely a single sample. The degree of impact likely varies depending on the target domain and the specific method for calculating nonlinear features; therefore, it should be kept in mind that specifying [‘no_weighting’] does not necessarily reduce the angular dependence of the features uniformly. Furthermore, when using large-scale datasets in research, the impact on the final results may be minimal, as the large sample size homogenizes the effects of rotation angles and statistically significant features with large variability are excluded, so the impact on the final results may be minimal.</p>
+<p>If possible, I believe the most appropriate approach would be to rotate even just one sample extracted from the actual data within the target domain to verify the degree of impact first, and then decide on the next steps.</p>
+<p>[Used plamo-3-translate-2b-Q4_K_M.gguf for translation from Japanese]</p>
+
+---
+
+## Post #22 by @letrasfan717 (2026-12-26 01:49 UTC)
+
+<p>Thank you for explaining this so carefully. The suggestion to rotate one sample from the actual target domain first makes a lot of sense to me, since it gives a direct check before changing settings for a larger dataset. I also had not realized that specifying no weighting does not remove the angular dependence uniformly, so noting the exact value used seems important for reproducibility.</p>
 
 ---
