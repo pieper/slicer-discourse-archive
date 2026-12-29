@@ -3,7 +3,7 @@ topic_id: 49382
 title: "Maskwrite 3D: an iPad app for editing segmentations that exports a Slicer scene"
 date: 2026-12-17
 url: https://discourse.slicer.org/t/49382
-last_bumped: 2026-12-25T03:01:17.787Z
+last_bumped: 2026-12-28T18:21:54.346Z
 ---
 
 # Maskwrite 3D: an iPad app for editing segmentations that exports a Slicer scene
@@ -58,5 +58,32 @@ Support and details: <a href="https://nosegoes.github.io/maskwrite3d/" class="in
 ## Post #6 by @stylefan627 (2026-12-25 03:01 UTC)
 
 <p>This looks like a thoughtful way to make quick edits away from a desk.  Exporting back to a Slicer scene is the key part for me, because it keeps the tablet work connected to the full workflow instead of turning it into a separate copy.</p>
+
+---
+
+## Post #7 by @Nose_Goes (2026-12-26 15:10 UTC)
+
+<p>Thank you, that is exactly the case I want tested. Segment names and colors are written into the .seg.nrrd header the same way Slicer writes them (Segment_N_Name, Segment_N_Color and so on), and the .mrml references that file with a relative path, so when the scene opens in Slicer the names and colors come back as they were on the iPad. In my own testing the round trip has been clean, but my test files started life in the app. I have not yet pushed a segmentation that started as a Slicer export back through and compared it segment by segment, so I’ll do that this week with a gzip and an RLE encoded .seg.nrrd and report back here. If you try it before I do and anything comes across wrong, I’d like to see the file.</p>
+
+---
+
+## Post #8 by @Nose_Goes (2026-12-26 15:11 UTC)
+
+<p>Thanks for the kind words. Painting is done on the full resolution voxel array, so brush strokes stay responsive on typical clinical CTs (512 x 512 by a few hundred slices). The cost is the 3D surface rebuild, not the painting, so the app only regenerates the 3D view when you ask for it rather than after every stroke. With that in place we tested an older generation iPad with several masks on a full head CT and it stayed smooth. Any Apple silicon iPad should handle it well. If you have a large micro-CT or a long-axis whole body scan and it starts to drag, let me know the dimensions and I’ll look at it.</p>
+
+---
+
+## Post #9 by @purrfan928 (2026-12-28 01:55 UTC)
+
+<p>Thanks for the update on performance. It is helpful to know the 3D surface rebuild is the part that can slow things down, rather than painting itself. For someone trying this with a smaller scan first, would you recommend starting with one segment and checking the exported scene in Slicer before adding more masks, just to confirm the names and colors come across as expected?</p>
+
+---
+
+## Post #10 by @Nose_Goes (2026-12-28 18:21 UTC)
+
+<p>Yes, that is how I’d start: one segment, export the Slicer folder, open it in Slicer and check name, color and alignment, then add more. We have been doing exactly this round trip on a sinus CT for a skull base project for several weeks and it has held up, including with several segments. I’ll still run the RLE encoded .seg.nrrd case as promised and post the result.</p>
+<p>For transparency (this is not an advertisement): the free version is limited to one segment, and the Slicer export is part of the Pro unlock. If you’d like to see an exported scene in Slicer before deciding, email <a href="mailto:maskwrite3d@outlook.com">maskwrite3d@outlook.com</a> and I’ll send a sample folder from the demo CT.</p>
+<p>One more thing coming in the next update: export as a plain DICOM series (image and masks, shared frame of reference), aimed at Mimics and other clinical packages that don’t read .seg.nrrd. I don’t have Mimics to verify it myself, so if anyone here uses it I’d be glad to hear whether it imports cleanly.</p>
+<p>Thanks again for thinking this through with me.</p>
 
 ---
