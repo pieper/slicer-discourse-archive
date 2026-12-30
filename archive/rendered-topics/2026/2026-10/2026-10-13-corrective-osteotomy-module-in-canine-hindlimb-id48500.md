@@ -3,7 +3,7 @@ topic_id: 48500
 title: "Corrective osteotomy module in canine hindlimb"
 date: 2026-10-13
 url: https://discourse.slicer.org/t/48500
-last_bumped: 2026-10-13T18:49:16.556Z
+last_bumped: 2026-12-29T20:48:52.439Z
 ---
 
 # Corrective osteotomy module in canine hindlimb
@@ -60,5 +60,36 @@ last_bumped: 2026-10-13T18:49:16.556Z
   <div style="clear: both"></div>
 </aside>
 
+
+---
+
+## Post #2 by @vetlabmatch (2026-12-29 16:05 UTC)
+
+<p>Thanks for sharing DoggyBone and building further on Dr. Burg’s axis analysis work. Having femoral and tibial axis planning packaged inside a dedicated 3D Slicer module is very useful for veterinary orthopedic teams, because most clinics otherwise bounce between generic DICOM viewers and manual caliper drawings on exported screenshots.</p>
+<p>One practical question for testing across clinics: does the workflow keep patient/study metadata intact when importing CT scans exported from different veterinary PACS systems, or do users need to normalize orientation and spacing before placing landmarks? Documenting any expected DICOM series assumptions (like slice thickness or coordinate frame) in the module notes will save new surgical planners a lot of trial and error.</p>
+
+---
+
+## Post #3 by @doggydoc (2026-12-29 17:51 UTC)
+
+<p>Thanks for the kind words, and for the practical question.</p>
+<p>DoggyBone does not have its own DICOM importer. CT series are loaded through Slicer’s standard DICOM module, so spacing, origin and orientation come from Slicer’s reconstruction of the DICOM geometry (Image Position / Image Orientation Patient). The module works entirely in Slicer’s world (RAS) coordinates in millimetres. Landmarks, axes, cutting planes and guides therefore do not depend on how the limb was positioned in the scanner or on the voxel grid. No reorientation or resampling is needed before placing landmarks, and anisotropic voxels are fine.</p>
+<p>The limb side is also not taken from the patient-position entry in the header, which is often inaccurate on veterinary scanners. It is derived from the handedness of the anatomical frame built from the placed landmarks. A wrong positioning entry can only rotate the limb, never mirror it, so it does not affect the measurements.</p>
+<p>The original CT is never modified, and its DICOM metadata stays in Slicer’s subject hierarchy. The optional “Export corrected CT” writes a simulated post-correction CT as a new series in the same patient and study (same Study Instance UID and Frame of Reference UID), so it sorts next to the original in a PACS. STL exports carry no DICOM metadata, only the patient number entered in the module, which is printed on the guide label.</p>
+<p>Assumptions worth knowing:</p>
+<ul>
+<li>The CT needs calibrated Hounsfield units, because segmentation and landmark snapping use a bone threshold in HU. Standard CT DICOM with rescale slope/intercept is fine.</li>
+<li>Thin slices give better bone surfaces and therefore a better guide fit. This matters more for the patient-specific guides than for the angle measurements.</li>
+<li>Gantry tilt or uneven slice spacing are handled by Slicer’s DICOM loader, which shows a warning and offers an acquisition transform. Accepting or hardening that transform is recommended before segmenting.</li>
+</ul>
+<p>Good point about documenting this. I’ll add a short “CT / DICOM requirements” section to the README.</p>
+<p>kind regards</p>
+<p>Matthias Frank</p>
+
+---
+
+## Post #4 by @vetlabmatch (2026-12-29 20:48 UTC)
+
+<p>That is really helpful, thank you for breaking down the RAS coordinate handling and the DICOM export behavior. Deriving the limb side from the landmark frame instead of trusting the header entry is a smart call since veterinary scanners get that wrong surprisingly often. Adding a short note in the README about calibrated Hounsfield units and accepting the gantry tilt transform will definitely help new clinics get clean guide fits on their first pass.</p>
 
 ---
