@@ -3,7 +3,7 @@ topic_id: 14802
 title: "Is 3D Slicer available for a tablet?"
 date: 2020-11-28
 url: https://discourse.slicer.org/t/14802
-last_bumped: 2026-12-26T02:48:57.950Z
+last_bumped: 2026-12-30T14:37:26.135Z
 ---
 
 # Is 3D Slicer available for a tablet?
@@ -119,5 +119,11 @@ The link is here:<br>
 ## Post #14 by @tipoletras718 (2026-12-26 02:48 UTC)
 
 <p>Thanks for sharing this. When you export the scene and reopen it in Slicer on a desktop, does the segmentation keep the same segment names and colors, or do you need to rename anything after import?</p>
+
+---
+
+## Post #15 by @Nose_Goes (2026-12-30 14:37 UTC)
+
+<p>As far as I can tell, it keeps the names and positions,  though the “pro” version is the one that can export to slicer formats. I’ve tried to make the free version as user-friendly as possible, but I have to maintain the app. I’m sure there are work arounds for sure though.</p>
 
 ---

@@ -3,7 +3,7 @@ topic_id: 49101
 title: "Automatic segmentation of renal arteries and veins in MRI"
 date: 2026-11-25
 url: https://discourse.slicer.org/t/49101
-last_bumped: 2026-11-26T02:07:26.031Z
+last_bumped: 2026-12-30T21:34:29.978Z
 ---
 
 # Automatic segmentation of renal arteries and veins in MRI
@@ -35,5 +35,14 @@ last_bumped: 2026-11-26T02:07:26.031Z
 <p>Hi sertac,</p>
 <p>May i ask if the agent’s only goal is to “segment out renal arteries and veins automatically from abdominal MRI”? If so, maybe it’s better to train a task-speicifc model for that, via some segmented dataset.</p>
 <p>Could you share a bit more details on this?</p>
+
+---
+
+## Post #3 by @Conor_O_Keeffe (2026-12-30 21:34 UTC)
+
+<p>Hi <a class="mention" href="/u/sertacaksoy">@sertacaksoy</a></p>
+<p>Have you trained total segmentor for the renal veins on CT? If so I would be very appreciative if you would be willing to share.</p>
+<p>Many thanks</p>
+<p>Conor</p>
 
 ---
